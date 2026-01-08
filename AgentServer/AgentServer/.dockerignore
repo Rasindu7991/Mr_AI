@@ -1,0 +1,8 @@
+bin/
+obj/
+publish/
+deploy.zip
+.vs/
+.vscode/
+*.user
+*.suo

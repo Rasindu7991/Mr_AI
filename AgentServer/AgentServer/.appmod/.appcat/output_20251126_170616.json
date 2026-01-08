@@ -1,0 +1,767 @@
+{
+  "version": "1.0.0",
+  "producer": ".NET AppCAT CLI",
+  "metadata": {
+    "analysisStartTime": "2025-11-26T11:36:38.9487764Z",
+    "analysisEndTime": "2025-11-26T11:36:59.2719261Z",
+    "privacyMode": "Protected",
+    "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2271074",
+    "targetIds": [
+      "AppService.Windows",
+      "AppService.Linux",
+      "AKS.Linux",
+      "AKS.Windows",
+      "ACA",
+      "AppServiceContainer.Linux",
+      "AppServiceContainer.Windows",
+      "AppServiceManagedInstance.Windows"
+    ],
+    "targetDisplayNames": [
+      "Azure App Service",
+      "Azure Kubernetes Service",
+      "Azure Container Apps",
+      "Azure App Service Container"
+    ],
+    "os": [
+      "windows",
+      "linux"
+    ]
+  },
+  "summary": {
+    "totalProjects": 2,
+    "totalIssues": 4,
+    "totalIncidents": 14,
+    "totalEffort": 56,
+    "charts": {
+      "severity": {
+        "mandatory": 0,
+        "optional": 6,
+        "potential": 8,
+        "information": 0
+      },
+      "category": {
+        "Local": 1,
+        "Security": 12,
+        "Dockerfile": 1
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "AgentServer.csproj",
+      "issues": 3,
+      "storyPoints": 51,
+      "properties": {
+        "appName": "AgentServer",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ]
+      },
+      "incidents": [
+        {
+          "ruleId": "Local.0006",
+          "incidentId": "595de2a6-c990-4893-9a1c-fd9d4669e693",
+          "location": "Program.cs",
+          "locationKind": "File",
+          "snippet": "http://",
+          "line": 79,
+          "column": 27,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "AppService.Linux": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "AKS.Linux": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "AKS.Windows": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "ACA": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 1,
+              "severity": "potential"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0003",
+          "incidentId": "9aa25bec-729e-475c-a444-d3c2a9efddcd",
+          "location": "Program.cs",
+          "locationKind": "File",
+          "snippet": "secret",
+          "line": 54,
+          "column": 25,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppService.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "ACA": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0003",
+          "incidentId": "ac930323-538e-410f-ae6b-7d42437d8763",
+          "location": "Program.cs",
+          "locationKind": "File",
+          "snippet": "secret",
+          "line": 54,
+          "column": 74,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppService.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "ACA": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0103",
+          "incidentId": "dd533d29-9084-4f07-9245-5c2332403c24",
+          "location": "Program.cs",
+          "locationKind": "File",
+          "snippet": "Microsoft.IdentityModel.Tokens.TokenValidationParameters",
+          "line": 62,
+          "column": 44,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppService.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "ACA": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0103",
+          "incidentId": "3ea3066b-408f-454d-99d6-d1153d688704",
+          "location": "Program.cs",
+          "locationKind": "File",
+          "snippet": "Microsoft.IdentityModel.Tokens.SymmetricSecurityKey",
+          "line": 70,
+          "column": 31,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppService.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "ACA": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0003",
+          "incidentId": "f6861ce2-1916-455e-9df8-3a25b2365afb",
+          "location": "Controllers\\AuthController.cs",
+          "locationKind": "File",
+          "snippet": "password",
+          "line": 35,
+          "column": 52,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppService.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "ACA": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0003",
+          "incidentId": "6dadb215-e2db-45f3-904d-40ac40290a09",
+          "location": "Services\\AuthService.cs",
+          "locationKind": "File",
+          "snippet": "secret",
+          "line": 24,
+          "column": 37,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppService.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "ACA": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0003",
+          "incidentId": "60b05d02-8fd4-4d9e-896c-014ac59dd51a",
+          "location": "Services\\AuthService.cs",
+          "locationKind": "File",
+          "snippet": "secret",
+          "line": 24,
+          "column": 86,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppService.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AKS.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "ACA": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0103",
+          "incidentId": "ede16bcf-660d-4e81-a67d-0b851d5b5677",
+          "location": "Services\\AuthService.cs",
+          "locationKind": "File",
+          "snippet": "Microsoft.IdentityModel.Tokens.SigningCredentials",
+          "line": 27,
+          "column": 12,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppService.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "ACA": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0103",
+          "incidentId": "3f607d54-324c-4f38-92ce-7e4c8f4c4a31",
+          "location": "Services\\AuthService.cs",
+          "locationKind": "File",
+          "snippet": "Microsoft.IdentityModel.Tokens.SigningCredentials",
+          "line": 27,
+          "column": 34,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppService.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "ACA": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0103",
+          "incidentId": "8ef76b1f-4ac4-4cc2-ac0c-8f006ea39a8d",
+          "location": "Services\\AuthService.cs",
+          "locationKind": "File",
+          "snippet": "Microsoft.IdentityModel.Tokens.SecurityAlgorithms",
+          "line": 27,
+          "column": 58,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppService.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "ACA": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0103",
+          "incidentId": "b5e93135-0f8d-48a1-8aa9-dded7c36f89e",
+          "location": "Services\\AuthService.cs",
+          "locationKind": "File",
+          "snippet": "Microsoft.IdentityModel.Tokens.SymmetricSecurityKey",
+          "line": 26,
+          "column": 12,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppService.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "ACA": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            }
+          },
+          "labels": []
+        },
+        {
+          "ruleId": "Security.0103",
+          "incidentId": "df682079-7ff9-4532-93c2-5308d107a22d",
+          "location": "Services\\AuthService.cs",
+          "locationKind": "File",
+          "snippet": "Microsoft.IdentityModel.Tokens.SymmetricSecurityKey",
+          "line": 26,
+          "column": 26,
+          "targets": {
+            "AppService.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppService.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AKS.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "ACA": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            },
+            "AppServiceManagedInstance.Windows": {
+              "effort": 5,
+              "severity": "potential"
+            }
+          },
+          "labels": []
+        }
+      ]
+    },
+    {
+      "path": ".",
+      "issues": 1,
+      "storyPoints": 5,
+      "properties": {
+        "appName": "",
+        "frameworks": [],
+        "languages": [
+          ""
+        ],
+        "tools": [
+          "MSBuild"
+        ]
+      },
+      "incidents": [
+        {
+          "ruleId": "Dockerfile.0101",
+          "incidentId": "4f8b3d42-752d-411b-a73e-a7647ff534b7",
+          "location": ".",
+          "locationKind": "file",
+          "message": "File(s) missing",
+          "snippet": "",
+          "targets": {
+            "AppService.Windows": {
+              "effort": 5,
+              "severity": "optional"
+            },
+            "AppService.Linux": {
+              "effort": 5,
+              "severity": "optional"
+            },
+            "AKS.Linux": {
+              "effort": 5,
+              "severity": "optional"
+            },
+            "AKS.Windows": {
+              "effort": 5,
+              "severity": "optional"
+            },
+            "ACA": {
+              "effort": 5,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Linux": {
+              "effort": 5,
+              "severity": "optional"
+            },
+            "AppServiceContainer.Windows": {
+              "effort": 5,
+              "severity": "optional"
+            }
+          },
+          "labels": []
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "Local.0006": {
+      "id": "Local.0006",
+      "description": "Your application has hardcoded URLs that might correspond to services that are not accessible on Azure.\n\nReview and ensure that the application is attempting to access URLs that would be available from Azure. You might need to migrate those services to Azure too, this way you will get the benefit of lower latency in the cloud.\n\nIf your application needs to depend on services that run on-premises, you can connect your Azure and local networks with ExpressRoute, Hybrid Connections, or VPN solutions.",
+      "title": "Hardcoded URLs detected",
+      "severity": "potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "ExpressRoute",
+          "url": "https://go.microsoft.com/fwlink/?LinkID=2250577"
+        },
+        {
+          "title": "Hybrid Connections",
+          "url": "https://go.microsoft.com/fwlink/?LinkID=2242588"
+        },
+        {
+          "title": "Connect an on-prem network",
+          "url": "https://go.microsoft.com/fwlink/?LinkID=2242591"
+        }
+      ],
+      "labels": []
+    },
+    "Security.0003": {
+      "id": "Security.0003",
+      "description": "Hardcoded sensitive data detected. \n\n Avoid placing sensitive data such as passwords, ids, tokens etc., directly in config files and code since it compromises the security of your application. \n\n Use Azure App Configuration or Azure KeyVault to store secrets.",
+      "title": "Hardcoded sensitive data detected",
+      "severity": "optional",
+      "effort": 3,
+      "links": [
+        {
+          "title": "Centralized app configuration and security",
+          "url": "https://go.microsoft.com/fwlink/?LinkID=2250733"
+        }
+      ],
+      "labels": []
+    },
+    "Security.0103": {
+      "id": "Security.0103",
+      "description": "Certificate management packages or configurations detected. This may indicate the application is using local or custom certificate handling, which could require adjustments when migrating to Azure. Consider using Azure Key Vault Certificates for secure storage, lifecycle management, and integration with Azure services.",
+      "title": "Certificate management dependency detected",
+      "severity": "potential",
+      "effort": 5,
+      "links": [
+        {
+          "title": "About Azure Key Vault certificates",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2335741"
+        }
+      ],
+      "labels": []
+    },
+    "Dockerfile.0101": {
+      "id": "Dockerfile.0101",
+      "description": "Ensure Dockerfile exists in the repository",
+      "title": "Dockerfile Missing",
+      "severity": "optional",
+      "effort": 5,
+      "links": [
+        {
+          "title": "docker",
+          "url": "https://docker.com"
+        }
+      ],
+      "labels": [
+        "domain=cloud-readiness",
+        "category=docker-containerization"
+      ]
+    }
+  }
+}
